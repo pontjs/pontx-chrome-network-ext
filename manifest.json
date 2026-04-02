@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Pontx Network Inspector",
+  "version": "1.0.0",
+  "description": "Chrome DevTools extension for inspecting XHR/Fetch requests with PontxSpec API matching",
+  "devtools_page": "src/devtools/index.html",
+  "permissions": ["storage"],
+  "icons": {
+    "16": "public/icons/icon16.png",
+    "48": "public/icons/icon48.png",
+    "128": "public/icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "src/background/service-worker.js",
+    "type": "module"
+  }
+}
